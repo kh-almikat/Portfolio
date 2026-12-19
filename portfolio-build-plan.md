@@ -171,8 +171,4 @@ Build a single-page personal portfolio website with **dark mode + light (cream) 
 
 ---
 
-## 9. Notes for the Agent
 
-- Reuse the gradient `#7c6cf0 → #ec4899` as the one consistent brand element across both themes — it should appear identically in the hero gradient text, education timeline, and CTA button in both dark and light modes.
-- Do not invent new sections or content beyond what's specified — this is a fixed-scope build.
-- If using React/Tailwind instead of vanilla HTML/CSS, map the CSS variables above to Tailwind theme colors (`dark` and `light` variants) rather than hardcoding hex values inline.
